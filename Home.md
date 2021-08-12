@@ -1,6 +1,8 @@
 Welcome to the Sentia-project-AWS wiki!
 
-This project uses AWS Cloudformation to provide AWS resources
+This project uses AWS Cloudformation to provide AWS resources.
+
+Use the sidebar to navigate through the wiki.
 
 ## Topics 
 
