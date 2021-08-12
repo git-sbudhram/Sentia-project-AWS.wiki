@@ -4,7 +4,7 @@ This project uses AWS Cloudformation to provide AWS resources.
 
 Use the sidebar to navigate through the wiki.
 
-## Topics 
+## Index
 
 * Environments and infrastructure 
 * Modules
