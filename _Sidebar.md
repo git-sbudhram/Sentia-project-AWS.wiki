@@ -1,4 +1,5 @@
 * [Home](https://github.com/git-sbudhram/Sentia-project-AWS/wiki)
+* [Cloudformation](https://github.com/git-sbudhram/Sentia-project-AWS/wiki/Cloudformation)
 * [Activity Log](https://github.com/git-sbudhram/Sentia-project-AWS/wiki/Activity-Log)
 * [Environments and infrastructure ](https://github.com/git-sbudhram/Sentia-project-AWS/wiki/Environments-and-infrastructure)
 * [Modules](https://github.com/git-sbudhram/Sentia-project-AWS/wiki/Modules)
