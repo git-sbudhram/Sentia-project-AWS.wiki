@@ -1,4 +1,4 @@
-Team Champions:
+Team WeAreTheChampions:
 
 * Antonio
 * Antony
