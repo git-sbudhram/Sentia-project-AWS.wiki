@@ -1,1 +1,1 @@
---
+We will be using Cloudwatch to log everything from the Beanstalk application and everything else related.
