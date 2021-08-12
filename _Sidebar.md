@@ -2,12 +2,12 @@
 * [Activity Log](https://github.com/git-sbudhram/Sentia-project-AWS/wiki/Activity-Log)
 * [Environments and infrastructure ](https://github.com/git-sbudhram/Sentia-project-AWS/wiki/Environments-and-infrastructure)
 * [Modules](https://github.com/git-sbudhram/Sentia-project-AWS/wiki/Modules)
-     - Elastic Beanstalk
-     - DocumentDB
-     - sFTP + S3
-     - Cron Server (Lambda)
-     - Logging
-     - Security 
-     - CI/CD
-     - Alerts / Monitoring
-     - Disaster Recovery
+     - [Elastic Beanstalk](https://github.com/git-sbudhram/Sentia-project-AWS/wiki/Elastic-Beanstalk)
+     - [DocumentDB](https://github.com/git-sbudhram/Sentia-project-AWS/wiki/DocumentDB)
+     - [sFTP + S3](https://github.com/git-sbudhram/Sentia-project-AWS/wiki/sFTP---S3)
+     - [Cron Server (Lambda)](https://github.com/git-sbudhram/Sentia-project-AWS/wiki/Cron-Jobs)
+     - [Logging](https://github.com/git-sbudhram/Sentia-project-AWS/wiki/Logging)
+     - [Security](https://github.com/git-sbudhram/Sentia-project-AWS/wiki/Security)
+     - [CI/CD](https://github.com/git-sbudhram/Sentia-project-AWS/wiki/CI-CD)
+     - [Alerts / Monitoring](https://github.com/git-sbudhram/Sentia-project-AWS/wiki/Alerts---Monitoring)
+     - [Disaster Recovery](https://github.com/git-sbudhram/Sentia-project-AWS/wiki/Disaster-Recovery)
