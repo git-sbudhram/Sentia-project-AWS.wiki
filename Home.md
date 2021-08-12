@@ -6,6 +6,8 @@ This project uses AWS Cloudformation to provide AWS resources
 
 ![](https://github.com/git-sbudhram/Sentia-project-AWS/blob/images/Diagram.png?raw=true)
 
+![Environment](https://github.com/git-sbudhram/Sentia-project-AWS/blob/images/Env%20Diagram.png?raw=true)
+
 ## Topics 
 
 * Environments and infrastructure 
