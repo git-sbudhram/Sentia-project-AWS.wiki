@@ -1,0 +1,1 @@
+![](https://github.com/git-sbudhram/Sentia-project-AWS/blob/images/Cloudformation%20Template.png?raw=true)
