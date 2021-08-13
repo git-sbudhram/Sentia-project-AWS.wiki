@@ -1,6 +1,7 @@
 * [Home](https://github.com/git-sbudhram/Sentia-project-AWS/wiki)
 * [Activity Log](https://github.com/git-sbudhram/Sentia-project-AWS/wiki/Activity-Log)
 * [Assignment](https://github.com/git-sbudhram/Sentia-project-AWS/wiki/Assignment)
+* [Brainstorming](https://github.com/git-sbudhram/Sentia-project-AWS/wiki/Brainstorming)
 * [Cloudformation](https://github.com/git-sbudhram/Sentia-project-AWS/wiki/Cloudformation)
 * [Environments](https://github.com/git-sbudhram/Sentia-project-AWS/wiki/Environments)
 * [Infrastructure](https://github.com/git-sbudhram/Sentia-project-AWS/wiki/Infrastructure)
