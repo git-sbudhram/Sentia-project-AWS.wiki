@@ -9,7 +9,7 @@
 
 * Udemy course on cloudformation followed by the team
 
-###July 28
+### July 28
 
 * Draw.io draft created
 * Udemy course on cloudformation
