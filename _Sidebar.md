@@ -4,7 +4,7 @@
 * [Environments](https://github.com/git-sbudhram/Sentia-project-AWS/wiki/Environments)
 * [Infrastructure](https://github.com/git-sbudhram/Sentia-project-AWS/wiki/Infrastructure)
 * [Modules](https://github.com/git-sbudhram/Sentia-project-AWS/wiki/Modules)
-     - [Elastic Beanstalk](https://github.com/git-sbudhram/Sentia-project-AWS/wiki/Elastic-Beanstalk)
+     - [Codestar (Elastic Beanstalk)](https://github.com/git-sbudhram/Sentia-project-AWS/wiki/Codestar-(Elastic-Beanstalk))
      - [DocumentDB](https://github.com/git-sbudhram/Sentia-project-AWS/wiki/DocumentDB)
      - [sFTP + S3](https://github.com/git-sbudhram/Sentia-project-AWS/wiki/sFTP---S3)
      - [Cron Server (Lambda)](https://github.com/git-sbudhram/Sentia-project-AWS/wiki/Cron-Jobs)
