@@ -1,1 +1,1 @@
-For CI/CD we will be using AWS Codestar that will host the Elastic Beanstalk service. AWS Codestar automates everything, e.g codepipeline, codedeploy, codebuild, codecommit, jira etc. 
+For CI/CD (continuous integration and either continuous delivery or continuous deployment) we will be using AWS Codestar that will host the Elastic Beanstalk service. AWS Codestar automates everything, e.g codepipeline, codedeploy, codebuild, codecommit, jira etc. 
