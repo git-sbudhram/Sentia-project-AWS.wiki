@@ -1,1 +1,1 @@
---
+The production environment will be hosted in several availability zones so that the application is always online if one availability zone goes down and data will be backed up every 6 hours.
