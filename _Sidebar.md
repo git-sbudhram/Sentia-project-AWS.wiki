@@ -2,6 +2,7 @@
 * [Activity Log](https://github.com/git-sbudhram/Sentia-project-AWS/wiki/Activity-Log)
 * [Cloudformation](https://github.com/git-sbudhram/Sentia-project-AWS/wiki/Cloudformation)
 * [Environments](https://github.com/git-sbudhram/Sentia-project-AWS/wiki/Environments)
+* [Infrastructure](https://github.com/git-sbudhram/Sentia-project-AWS/wiki/Infrastructure)
 * [Modules](https://github.com/git-sbudhram/Sentia-project-AWS/wiki/Modules)
      - [Elastic Beanstalk](https://github.com/git-sbudhram/Sentia-project-AWS/wiki/Elastic-Beanstalk)
      - [DocumentDB](https://github.com/git-sbudhram/Sentia-project-AWS/wiki/DocumentDB)
