@@ -1,1 +1,1 @@
---
+Cloudwatch and SNS topics to notify the admins if something goes wrong
